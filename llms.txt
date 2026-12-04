@@ -1,0 +1,20 @@
+# Mount Carmel Games
+
+> Independent games and everyday software from Mount Carmel Games LLC.
+
+## BiteScribe
+
+- [BiteScribe](https://mountcarmelgames.com/apps/bitescribe): A personal calorie and macro tracker for Windows, iOS, and Android. Log by text, photo, or barcode. Review and edit food cards before saving; source links are shown when available. AI estimates can be wrong.
+- Pricing: 3-day free trial, then $4.99/month for Premium. Meal logging and AI features require Premium. Start the trial on iPhone or Android and use the same account on Windows.
+- Scope: One person's diary, without team accounts or clinical tools. History cannot be imported from another tracker.
+- [Privacy](https://mountcarmelgames.com/apps/bitescribe/privacy_policy)
+- [Terms](https://mountcarmelgames.com/apps/bitescribe/terms)
+- [Support](https://mountcarmelgames.com/contact)
+
+## Studio
+
+- [Team](https://mountcarmelgames.com/team): Founder Jeffery Bunn, game and software developer.
+- [Games](https://mountcarmelgames.com/games)
+- [Apps](https://mountcarmelgames.com/apps)
+- [Sitemap](https://mountcarmelgames.com/sitemap.xml)
+
